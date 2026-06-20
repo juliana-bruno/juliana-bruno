@@ -10,7 +10,7 @@
 - I learned some MySQL and C
 
 **Connect with me!**
-- LinkedIn: in/juliana-bruno-comp-sci
+- LinkedIn: [in/juliana-bruno-comp-sci](https://www.linkedin.com/in/juliana-bruno-comp-sci/)
 <!--
 **juliana-bruno/juliana-bruno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
