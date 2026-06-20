@@ -1,5 +1,16 @@
-## Hi there 👋
+## Juliana Bruno
 
+**About me:**
+- Rising junior at Saint Joseph's University
+- Computer Science major
+- Mathematics minor
+
+**Currently learning:**
+- I am currently learning Java
+- I learned some MySQL and C
+
+**Connect with me!**
+- LinkedIn: 
 <!--
 **juliana-bruno/juliana-bruno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
